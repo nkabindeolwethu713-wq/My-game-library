@@ -1,0 +1,22 @@
+body
+{
+   background-image: url("RDR2 Background.png");
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+   background-attachment: fixed;
+}
+
+img
+{
+    margin: 100px;
+    border-radius: 0.5cm;
+    width: 500px;
+    height:750px;
+
+}
+
+h1
+{
+   text-box: unset;
+}
