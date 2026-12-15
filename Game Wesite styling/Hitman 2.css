@@ -1,0 +1,16 @@
+body
+{
+    background-image: url("Hitman 2 background.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no repeat;
+    background-attachment: fixed;
+}
+
+img
+{
+    margin: 100px;
+    border-radius: 1cm;
+    width: 500px;
+    height:750px;
+}
